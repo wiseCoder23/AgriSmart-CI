@@ -1,0 +1,45 @@
+# ─── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ─── Environnements virtuels ──────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# ─── Jupyter ──────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ─── Modèles sérialisés (trop lourds pour Git) ────────────────
+models/agrismart_model/*.pkl
+# Pour versionner les modèles, utiliser Git LFS ou DVC
+
+# ─── Données sensibles ────────────────────────────────────────
+# data/*.csv   ← décommenter si les données sont confidentielles
+
+# ─── IDEs ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ─── Variables d'environnement ────────────────────────────────
+.env
+.env.local
+*.env
+
+# ─── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
